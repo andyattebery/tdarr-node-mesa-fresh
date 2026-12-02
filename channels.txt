@@ -31,4 +31,4 @@
 
 # channel  ppa                    version
 kisak      ppa:kisak/kisak-mesa   26.3.1~kisak3~n
-mesarc     ppa:ernstp/mesarc      26.3.1+git2611241322.7073a4c4a68~n~mesarc2
+mesarc     ppa:ernstp/mesarc      26.3.1+git2611251655.7692b9a5033~n~mesarc4
